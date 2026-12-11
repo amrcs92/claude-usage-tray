@@ -39,6 +39,7 @@ Claude Usage Tray shows your 5-hour session limit and weekly limits without open
 - [Development](#development)
 - [Project layout](#project-layout)
 - [Known limitations](#known-limitations)
+- [Support](#support)
 
 ---
 
@@ -322,3 +323,7 @@ build.ps1         PyInstaller build script
 - **Windows only.** The app relies on the tray, WebView2, toasts and the registry.
 - **One account.** It shows whichever account Claude Code is logged into.
 - **Memory use.** The WebView2 popup costs more RAM than a native window would. The popup is created once and hidden rather than destroyed, so it opens instantly.
+
+## Support
+
+Claude Usage Tray is free. If it saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/amrashraf92) ☕
